@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Devotional app icon">
+  <rect width="512" height="512" rx="96" fill="#1d1711"/>
+  <path d="M256 78c48 58 72 111 72 160 0 55-32 96-72 96s-72-41-72-96c0-49 24-102 72-160Z" fill="#f47c20"/>
+  <path d="M145 332c63 36 159 36 222 0-15 63-57 102-111 102s-96-39-111-102Z" fill="#007c89"/>
+  <path d="M256 151c26 36 39 67 39 94 0 32-17 56-39 56s-39-24-39-56c0-27 13-58 39-94Z" fill="#fff8ec"/>
+</svg>

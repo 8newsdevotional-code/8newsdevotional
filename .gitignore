@@ -1,0 +1,12 @@
+.next
+.vercel
+node_modules
+.env
+.env.local
+.env.production
+dist
+coverage
+*.tsbuildinfo
+public/brand/*
+!public/brand/README.md
+!public/brand/8-news-logo.png
